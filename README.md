@@ -12,7 +12,7 @@
 - Key metrics (PnL, win rate, leverage distribution) were engineered to evaluate trader behavior under different sentiment regimes.
 
 ## Insights & Strategy Recommendations
-- **Insight 1**: [Insert your chart finding here, e.g., Traders exhibit higher leverage during Greed sentiment, leading to increased PnL volatility.][cite: 1]
-- **Insight 2**: [Insert your chart finding here, e.g., 'Consistent Winners' demonstrate lower leverage usage regardless of sentiment.][cite: 1]
+- **Insight 1**: Performance by Sentiment Tables
+- **Insight 2**: PnL Distribution by Sentiment
 - **Strategy 1**: During 'Fear' days, enforce a maximum leverage cap for identified 'Inconsistent' traders to mitigate drawdown[cite: 1].
 - **Strategy 2**: During 'Greed' days, trigger alerts for high-frequency accounts showing signs of over-exposure[cite: 1].# Trade_Preformance_vs_Market_Sentiment
