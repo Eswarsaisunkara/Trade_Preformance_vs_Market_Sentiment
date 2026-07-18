@@ -14,5 +14,5 @@
 ## Insights & Strategy Recommendations
 - **Insight 1**: Performance by Sentiment Tables
 - **Insight 2**: PnL Distribution by Sentiment
-- **Strategy 1**: During 'Fear' days, enforce a maximum leverage cap for identified 'Inconsistent' traders to mitigate drawdown[cite: 1].
-- **Strategy 2**: During 'Greed' days, trigger alerts for high-frequency accounts showing signs of over-exposure[cite: 1].# Trade_Preformance_vs_Market_Sentiment
+- **Strategy 1**: During 'Fear' days, enforce a maximum leverage cap for identified 'Inconsistent' traders to mitigate drawdown.
+- **Strategy 2**: During 'Greed' days, trigger alerts for high-frequency accounts showing signs of over-exposure. # Trade_Preformance_vs_Market_Sentiment
